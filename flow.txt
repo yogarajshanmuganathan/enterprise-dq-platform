@@ -1,0 +1,30 @@
+enterprise-dq-platform/
+│
+├── docker-compose.yml
+├── .env
+├── README.md
+├── requirements.txt
+│
+├── data/
+│   ├── raw/
+│   └── archive/
+│
+├── ingestion/
+│   └── incremental_loader.py
+│
+├── sql/
+│   ├── 01_create_schemas.sql
+│   ├── 02_metadata_tables.sql
+│
+├── dbt_project/
+│
+├── airflow/
+│   └── dags/
+│
+├── monitoring/
+│   └── dq_queries.sql
+│
+├── powerbi/
+│
+└── docs/
+    └── architecture.png
